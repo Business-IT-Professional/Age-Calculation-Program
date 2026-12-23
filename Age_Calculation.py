@@ -8,3 +8,4 @@ def age_calculation(yyyy,mm,dd):
     result = f"The age is {age_calculation}"
     print(result)
 age_calculation(2001,11,6)
+
